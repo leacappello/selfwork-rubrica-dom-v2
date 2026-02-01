@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rubrica</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container mt-4">
+        <div class="row">
+            <div class="col-12">
+                <h1>Rubrica</h1>
+            </div>
+
+            <div class="col-12 col-md-6">
+                <input type="text" id="nameInput" class="form-control" placeholder="nome">
+            </div>
+
+            <div class="col-12 col-md-6">
+                <input type="number" id="numberInput" class="form-control" placeholder="numero">
+            </div>
+
+            <div class="col-12 mt-3">
+                <button class="btn btn-primary" id="btnShow">Mostra contatti</button>
+                <button class="btn btn-success" id="btnAdd">Aggiungi contatto</button>
+                <button class="btn btn-danger" id="btnRemove">Rimuovere contatto</button>
+                <button class="btn btn-warning" id="btnEdit">Modifica contatto</button>
+            </div>
+
+            <div class="col-12 mt-4">
+                <div class="containerContacts"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
+
+
